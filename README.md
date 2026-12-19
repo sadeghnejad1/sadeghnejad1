@@ -35,6 +35,20 @@ I am interested in research collaborations and opportunities in GeoAI, geospatia
 
 Research prototypes and archived datasets are intended for scientific exploration, not operational emergency warnings. Private source repositories and unpublished inputs remain restricted.
 
+## Public coding portfolio
+
+Each repository contains reproducible sample code, documentation, synthetic data and automated tests. These educational demonstrations are separate from the original dissertation data.
+
+| Repository | Demonstration |
+| --- | --- |
+| [GeoAI-Toolbox](https://github.com/sadeghnejad1/GeoAI-Toolbox) | WGS84 coordinates, GeoJSON polygon checks and distances |
+| [Landslide-Susceptibility-ML](https://github.com/sadeghnejad1/Landslide-Susceptibility-ML) | Random Forest, gradient boosting and educational 1D-CNN on synthetic grouped data |
+| [Geo-Digital-Twin](https://github.com/sadeghnejad1/Geo-Digital-Twin) | Local environmental sensor dashboard and scenario API |
+| [Remote-Sensing-Workflows](https://github.com/sadeghnejad1/Remote-Sensing-Workflows) | NDVI, NDWI, NDBI and valid-pixel masking |
+| [Spatial-Data-Science](https://github.com/sadeghnejad1/Spatial-Data-Science) | IDW and global Moran's I on a synthetic metric grid |
+
+These examples are not operational hazard predictions or reproductions of published research metrics. Original research materials remain private.
+
 ## Technical toolkit
 
 | Area | Tools and methods |
